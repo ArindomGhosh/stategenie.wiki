@@ -1,4 +1,3 @@
-Welcome to the stategenie wiki!
 ## Usage
 
 `StateGenie` provides following annotations:
